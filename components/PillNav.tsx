@@ -282,7 +282,6 @@ const PillNav: React.FC<PillNavProps> = ({
             href={items[0].href}
             aria-label="Home"
             onMouseEnter={handleLogoEnter}
-            role="menuitem"
             ref={(el) => {
               logoRef.current = el;
             }}
@@ -329,7 +328,6 @@ const PillNav: React.FC<PillNavProps> = ({
           }}
         >
           <ul
-            role="menubar"
             className="list-none flex items-stretch m-0 p-[3px] h-full"
             style={{ gap: "var(--pill-gap)" }}
           >
@@ -388,10 +386,9 @@ const PillNav: React.FC<PillNavProps> = ({
                 "relative overflow-hidden inline-flex items-center justify-center h-full no-underline rounded-full box-border font-semibold text-[16px] leading-[0] uppercase tracking-[0.2px] whitespace-nowrap cursor-pointer px-0";
 
               return (
-                <li key={item.href} role="none" className="flex h-full">
+                <li key={item.href} className="flex h-full">
                   {isRouterLink(item.href) ? (
                     <Link
-                      role="menuitem"
                       href={item.href}
                       className={basePillClasses}
                       style={pillStyle}
@@ -403,7 +400,6 @@ const PillNav: React.FC<PillNavProps> = ({
                     </Link>
                   ) : (
                     <a
-                      role="menuitem"
                       href={item.href}
                       className={basePillClasses}
                       style={pillStyle}
